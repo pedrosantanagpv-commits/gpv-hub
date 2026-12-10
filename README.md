@@ -1,6 +1,13 @@
-# GPV Hub — V1.0.0
+# GPV Hub — V1.0.1
 
 Portal Informativo & Treinamentos GPV Associados. Nome provisório adotado para esta entrega; pode ser alterado. Consulta pública sem cadastro. Área de administração separada, com autorização no banco.
+
+## Atualização V1.0.1
+- Logos fornecidos do Power CRM e Visto, com fundo transparente e cores originais preservadas.
+- Cards refinados com efeitos de hover e ações independentes de consulta e acesso externo.
+- Links oficiais nas páginas individuais e na página inicial.
+- Atualize os arquivos na raiz do repositório existente; não crie outro projeto nem execute novamente o SQL. Não há alteração no banco ou nas variáveis de ambiente.
+- Commit sugerido: `V1.0.1 - Logos e acesso as ferramentas`.
 
 ## 1. O que está nesta versão
 - Interface React / TypeScript / Vite, identidade visual GPV, menu responsivo, banner baseado no mockup aprovado e microinterações CSS com preferência por movimento reduzido.
