@@ -1,6 +1,13 @@
-# GPV Hub — V1.0.1
+# GPV Hub — V1.0.2
 
 Portal Informativo & Treinamentos GPV Associados. Nome provisório adotado para esta entrega; pode ser alterado. Consulta pública sem cadastro. Área de administração separada, com autorização no banco.
+
+## Atualização V1.0.2
+- Guia Visto de envio de vistoria pendente, em Solução de problemas, página Visto, busca e início.
+- Passos ilustrados e PDF com nome e placa ocultados nas capturas.
+- Em modo demonstração não precisa de SQL. Quando Supabase estiver configurado, execute `supabase/002_visto_guia.sql` após `001_initial.sql` para publicar o guia. Não duplica o registro se executado novamente.
+- A rota local do PDF é permitida especificamente; o roteamento por hash dispensa rewrite global.
+- Commit sugerido: `V1.0.2 - Guia de vistoria pendente`.
 
 ## Atualização V1.0.1
 - Logos fornecidos do Power CRM e Visto, com fundo transparente e cores originais preservadas.
@@ -45,7 +52,7 @@ insert into public.admin_users (user_id) values ('UUID-DO-USUARIO');
 ```
 4. Copie Project URL e chave pública anon/publishable em Project Settings/API Keys. Nunca use a service_role ou secret key no frontend.
 5. Na Vercel, Settings > Environment Variables, adicione `VITE_SUPABASE_URL` e `VITE_SUPABASE_ANON_KEY`. Se testar localmente, copie `.env.example` para `.env.local` e preencha. Faça redeploy.
-6. O portal passa a consultar dados reais (inicialmente vazio). Abra Área administrativa no rodapé lateral, autentique-se e crie conteúdos. Marque Publicar para torná-los visíveis a qualquer visitante. Canais de atendimento podem usar tipo Canal de atendimento e URL https, tel ou mailto.
+6. O portal passa a consultar dados reais (incluindo o guia se executar a migration 002). Abra Área administrativa no rodapé lateral, autentique-se e crie conteúdos. Marque Publicar para torná-los visíveis a qualquer visitante. Canais de atendimento podem usar tipo Canal de atendimento e URL https, tel ou mailto.
 
 ## 6. Checklist de aceite
 - [ ] Build Vercel concluído sem erros e console sem erros de execução.
@@ -58,3 +65,10 @@ insert into public.admin_users (user_id) values ('UUID-DO-USUARIO');
 
 ## 7. Limitações da entrega
 O ambiente de criação não tinha acesso ao registro npm; portanto não foi possível instalar dependências nem executar o build, testar a interface no navegador ou validar a conexão com um projeto Supabase real. O código e os arquivos estão preparados para a primeira publicação e precisam passar pelo checklist acima. A versão usa CSS próprio em vez de Tailwind/Motion para reduzir dependências. Logo derivado do material fornecido e banner recortado do mockup aprovado.
+
+## V1.0.3 — Central de atendimento
+Contatos oficiais disponíveis na página inicial, na seção Suporte e atendimento e na busca. Os três canais são definidos em `src/support.tsx` e independem do Supabase; não é necessária migration adicional. Alterações nesses contatos nesta versão exigem atualizar o arquivo e publicar novamente. Conteúdos adicionais do tipo Canal de atendimento continuam disponíveis pelo painel administrativo quando conectado ao banco.
+- SDC: (81) 99122-3928 (WhatsApp)
+- SDA: (81) 97340-2195 (WhatsApp)
+- Assistência 24h: 0800 111 1414, 0800 591 8357, 0800 591 8674; WhatsApp (81) 99424-5276.
+Teste os links em dispositivo móvel e a cópia de números em HTTPS.
