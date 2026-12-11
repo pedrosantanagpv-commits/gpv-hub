@@ -1,4 +1,4 @@
-# GPV Hub — V1.0.2
+# GPV Hub — V1.0.5
 
 Portal Informativo & Treinamentos GPV Associados. Nome provisório adotado para esta entrega; pode ser alterado. Consulta pública sem cadastro. Área de administração separada, com autorização no banco.
 
@@ -76,3 +76,9 @@ Teste os links em dispositivo móvel e a cópia de números em HTTPS.
 ## V1.0.4 — Identidade dos canais de suporte
 - Artes aprovadas SDC e SDA centralizadas nos cards, com hover suave e suporte a movimento reduzido.
 - Contatos, links, conteúdo e configuração do Supabase preservados.
+
+## V1.0.5 — Treinamento PCR-001
+- Guia Power CRM: da negociação à vistoria, com oito páginas ilustradas em WebP e PDF aprovado completo.
+- Disponível em Treinamentos, Power CRM, início e busca.
+- Sem Supabase, funciona automaticamente. Com Supabase ativo, execute `supabase/003_power_crm_pcr001.sql` após a migration 001. A migration é idempotente e não sobrescreve edições existentes.
+- Commit: `V1.0.5 - Treinamento Power CRM PCR-001`.
