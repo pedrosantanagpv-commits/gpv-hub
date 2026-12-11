@@ -72,3 +72,7 @@ Contatos oficiais disponíveis na página inicial, na seção Suporte e atendime
 - SDA: (81) 97340-2195 (WhatsApp)
 - Assistência 24h: 0800 111 1414, 0800 591 8357, 0800 591 8674; WhatsApp (81) 99424-5276.
 Teste os links em dispositivo móvel e a cópia de números em HTTPS.
+
+## V1.0.4 — Identidade dos canais de suporte
+- Artes aprovadas SDC e SDA centralizadas nos cards, com hover suave e suporte a movimento reduzido.
+- Contatos, links, conteúdo e configuração do Supabase preservados.
